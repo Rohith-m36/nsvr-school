@@ -68,7 +68,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <p className="font-semibold text-foreground">{t("email")}</p>
-                  <p className="text-muted-foreground">nsvrpublicschool@gmail.com</p>
+                  <p className="text-muted-foreground">nsvrups1999@gmail.com</p>
                 </div>
               </div>
             </div>
